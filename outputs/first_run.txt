@@ -1,0 +1,4 @@
+Delivery development 16 reserved 4
+DummyRegressor folds [11.75       10.875      13.25       11.83333333] mean 11.927083333333332
+Wine development 142 reserved 36
+DummyClassifier folds [0.19512195 0.19512195 0.18803419 0.18803419 0.18803419] mean 0.19086929330831767

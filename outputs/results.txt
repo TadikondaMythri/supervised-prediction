@@ -1,0 +1,18 @@
+Delivery | 16 development, 4 held out
+Mean validation MAE (minutes) over 4 folds
+  Mean         11.927083
+  Linear       1.617162
+  Quadratic    1.704878
+Selected Linear | held-out MAE (minutes) = 2.202006
+Largest error at 2 km | actual 15, predicted 11.307 minutes
+
+Wine | 142 development, 36 held out
+Mean validation macro F1 over 5 folds
+  Majority     0.190869
+  Logistic     0.979637
+  KNN-5        0.951248
+  KNN-3        0.938714
+  RBF SVM      0.986482
+Selected RBF SVM | held-out macro F1 = 0.970962
+Accuracy = 0.972222
+Incorrect row IDs = [130]

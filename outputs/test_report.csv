@@ -1,0 +1,35 @@
+case_id,input,expected,actual,result
+T01,Delivery split,"(16, 4)","(16, 4)",PASS
+T02,Delivery disjoint complete split,True,True,PASS
+T03,Delivery training and validation isolated,True,True,PASS
+T04,Delivery Mean matches shared folds,True,True,PASS
+T05,Delivery Linear matches shared folds,True,True,PASS
+T06,Delivery Quadratic matches shared folds,True,True,PASS
+T07,Delivery only validation winner,['Linear'],['Linear'],PASS
+T08,Delivery held-out IDs,"[0, 17, 15, 1]","[0, 17, 15, 1]",PASS
+T09,Delivery prediction shape,"(4,)","(4,)",PASS
+T10,Delivery actual values match source,True,True,PASS
+T11,Finite delivery estimates,True,True,PASS
+T12,Delivery metric from true labels,2.202006,2.202006,PASS
+T13,Delivery one input,"(1,)","(1,)",PASS
+T14,Delivery empty,ValueError,ValueError,PASS
+T15,Delivery missing batch axis,ValueError,ValueError,PASS
+T16,Wine split,"(142, 36)","(142, 36)",PASS
+T17,Wine disjoint complete split,True,True,PASS
+T18,Wine training and validation isolated,True,True,PASS
+T19,Wine Majority matches shared folds,True,True,PASS
+T20,Wine Logistic matches shared folds,True,True,PASS
+T21,Wine KNN-5 matches shared folds,True,True,PASS
+T22,Wine KNN-3 matches shared folds,True,True,PASS
+T23,Wine RBF SVM matches shared folds,True,True,PASS
+T24,Wine only validation winner,['RBF SVM'],['RBF SVM'],PASS
+T25,Wine held-out IDs,"[10, 134, 28, 121, 62, 51, 7, 66, 129, 166, 102, 143, 42, 130, 14, 108, 105, 20, 100, 38, 93, 60, 22, 18, 98, 64, 58, 132, 112, 155, 48, 176, 94, 177, 164, 173]","[10, 134, 28, 121, 62, 51, 7, 66, 129, 166, 102, 143, 42, 130, 14, 108, 105, 20, 100, 38, 93, 60, 22, 18, 98, 64, 58, 132, 112, 155, 48, 176, 94, 177, 164, 173]",PASS
+T26,Wine prediction shape,"(36,)","(36,)",PASS
+T27,Wine actual values match source,True,True,PASS
+T28,"Wine labels in {0,1,2}",True,True,PASS
+T29,Wine reported accuracy,0.972222,0.972222,PASS
+T30,Wine metric from true labels,0.970962,0.970962,PASS
+T31,Wine one input,"(1,)","(1,)",PASS
+T32,Wine empty,ValueError,ValueError,PASS
+T33,Wine missing batch axis,ValueError,ValueError,PASS
+T34,Straight line at 5 and 6,15 and 17 within 1e-9,max error 0.0,PASS
